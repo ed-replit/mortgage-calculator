@@ -94,6 +94,8 @@ const ResultsDisplay = ({ results, fees }) => {
             <span className="font-medium">{results.balance.length - 1} months</span>
           </div>
         </div>
+
+        <p className="text-sm text-gray-600">These estimates do not constitute a loan commitment.</p>
       </div>
     </div>
   );
